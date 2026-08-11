@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Warung Nasi Jamblang Bu Rina — Demo Website UMKM</title>
+<meta name="description" content="Demo website UMKM kuliner Cirebon.">
+<style>
+:root{--brown:#6d3212;--orange:#e88a1a;--green:#2f7d32;--cream:#fff9ef;--ink:#2b211b;--muted:#75685f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff}
+a{text-decoration:none;color:inherit}.container{max-width:1120px;margin:auto;padding:0 22px}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid #eee}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--brown)}.brand span{display:block;font-size:13px;color:var(--orange)}.brand b{font-family:Georgia,serif;font-size:24px}
+nav{display:flex;gap:24px;font-size:14px;font-weight:700}nav a:hover{color:var(--orange)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 19px;border-radius:999px;font-weight:800;border:0;cursor:pointer}.btn-primary{background:var(--green);color:#fff}.btn-orange{background:var(--orange);color:#fff}.btn-outline{border:1px solid #fff;color:#fff;background:transparent}
+.hero{min-height:600px;display:flex;align-items:center;background:linear-gradient(90deg,rgba(35,17,8,.88),rgba(35,17,8,.42)),url('hero-food.png') center/cover no-repeat;color:#fff}
+.hero-content{max-width:610px;padding:90px 0}.badge{display:inline-block;background:#9a4c17;padding:8px 14px;border-radius:999px;font-size:13px;font-weight:800;margin-bottom:16px}.hero h1{font-size:clamp(44px,7vw,76px);line-height:.98;margin:0 0 20px;font-family:Georgia,serif}.hero p{font-size:19px;line-height:1.6;max-width:560px;color:#f5eee8}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.features{margin-top:-44px;position:relative}.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border-radius:20px;box-shadow:0 12px 35px rgba(0,0,0,.12);padding:24px}.feature{padding:10px 18px;border-right:1px solid #eee}.feature:last-child{border:0}.feature strong{display:block;margin-bottom:5px}.feature small{color:var(--muted);line-height:1.5}
+section{padding:90px 0}.section-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:30px}.eyebrow{color:var(--orange);font-weight:900;font-size:13px;text-transform:uppercase;letter-spacing:1px}.section-title{font-family:Georgia,serif;font-size:40px;margin:7px 0 0}.muted{color:var(--muted);line-height:1.7}
+.menu-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.card{border:1px solid #eee;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 5px 20px rgba(0,0,0,.05)}.card-img{height:190px;background:linear-gradient(135deg,#f0d2a6,#8c4218);display:flex;align-items:center;justify-content:center;color:#fff;font-size:50px}.card-body{padding:18px}.card h3{margin:0 0 7px;font-size:18px}.price{color:var(--green);font-weight:900;font-size:18px;margin-top:12px}
+.about{background:var(--cream)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.story{background:#fff;border-radius:22px;padding:32px;box-shadow:0 10px 30px rgba(0,0,0,.06)}.story h3{font-family:Georgia,serif;font-size:28px}.quote{border-left:4px solid var(--orange);padding-left:18px;font-style:italic;color:#5f5148}
+.cta{background:var(--brown);color:#fff;border-radius:24px;padding:45px;display:flex;justify-content:space-between;align-items:center;gap:30px}.cta h2{font-family:Georgia,serif;font-size:34px;margin:0 0 8px}.cta p{margin:0;color:#eadbd0}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.contact-card{padding:24px;border:1px solid #eee;border-radius:18px}.contact-card b{display:block;margin-bottom:8px}.contact-card span{color:var(--muted);line-height:1.6}
+footer{background:#221812;color:#fff;padding:35px 0}.footer{display:flex;justify-content:space-between;gap:20px}.footer small{color:#c9bcb5}
+@media(max-width:850px){nav{display:none}.feature-grid,.menu-grid{grid-template-columns:repeat(2,1fr)}.feature:nth-child(2){border:0}.about-grid{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}.cta{display:block}.cta .btn{margin-top:20px}.hero{min-height:560px}}
+@media(max-width:520px){.feature-grid,.menu-grid{grid-template-columns:1fr}.feature{border:0;border-bottom:1px solid #eee}.feature:last-child{border:0}.hero h1{font-size:48px}.section-title{font-size:32px}.nav{height:68px}.brand b{font-size:19px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#"><span>🍃</span><div><span>Warung Nasi Jamblang</span><b>Bu Rina</b></div></a>
+    <nav>
+      <a href="#menu">Menu</a><a href="#tentang">Tentang Kami</a><a href="#galeri">Galeri</a><a href="#lokasi">Lokasi</a>
+    </nav>
+    <a class="btn btn-primary" href="https://wa.me/6281234567890" target="_blank">💬 Pesan via WhatsApp</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="container hero-content">
+    <span class="badge">Kuliner Khas Cirebon</span>
+    <h1>Nasi Jamblang<br>Bu Rina</h1>
+    <p>Cita rasa khas Cirebon sejak 1998. Bumbu meresap, lauk berlimpah, harga bersahabat.</p>
+    <div class="actions">
+      <a class="btn btn-orange" href="#menu">🍽 Lihat Menu</a>
+      <a class="btn btn-outline" href="https://wa.me/6281234567890" target="_blank">💬 Pesan Sekarang</a>
+    </div>
+  </div>
+</section>
+
+<div class="container features"><div class="feature-grid">
+  <div class="feature"><strong>🌿 Masakan Fresh</strong><small>Dimasak setiap hari dari bahan pilihan.</small></div>
+  <div class="feature"><strong>🍲 Rasa Otentik</strong><small>Resep turun-temurun khas Cirebon.</small></div>
+  <div class="feature"><strong>🏷 Harga Terjangkau</strong><small>Porsi banyak, harga bersahabat.</small></div>
+  <div class="feature"><strong>🛵 Siap Antar</strong><small>Melayani pesanan antar wilayah Cirebon.</small></div>
+</div></div>
+
+<section id="menu"><div class="container">
+  <div class="section-head"><div><div class="eyebrow">Favorit pelanggan</div><h2 class="section-title">Menu Unggulan</h2></div><a href="#kontak" class="btn btn-orange">Pesan Sekarang</a></div>
+  <div class="menu-grid">
+    <article class="card"><div class="card-img">🍚</div><div class="card-body"><h3>Nasi Jamblang Komplit</h3><p class="muted">Nasi + pilihan lauk khas Jamblang.</p><div class="price">Rp18.000</div></div></article>
+    <article class="card"><div class="card-img">🥘</div><div class="card-body"><h3>Empal Gentong</h3><p class="muted">Empal daging sapi kuah rempah khas Cirebon.</p><div class="price">Rp20.000</div></div></article>
+    <article class="card"><div class="card-img">🥚</div><div class="card-body"><h3>Telur Balado</h3><p class="muted">Telur rebus dengan bumbu balado pedas manis.</p><div class="price">Rp6.000</div></div></article>
+    <article class="card"><div class="card-img">🌶️</div><div class="card-body"><h3>Perkedel Kentang</h3><p class="muted">Perkedel kentang spesial buatan sendiri.</p><div class="price">Rp4.000</div></div></article>
+  </div>
+</div></section>
+
+<section class="about" id="tentang"><div class="container about-grid">
+  <div><div class="eyebrow">Cerita di balik rasa</div><h2 class="section-title">Dari dapur kecil,<br>jadi favorit keluarga.</h2><p class="muted">Warung Nasi Jamblang Bu Rina berdiri sejak 1998. Berawal dari usaha kecil di depan rumah, kini menjadi salah satu pilihan kuliner untuk warga dan wisatawan yang ingin menikmati cita rasa khas Cirebon.</p><p class="muted">Kami berkomitmen menyajikan makanan dengan rasa terbaik dan pelayanan yang ramah.</p></div>
+  <div class="story"><h3>“Masakan rumahan, rasa yang bikin pulang lagi.”</h3><p class="quote">Kami percaya makanan enak tidak harus mahal. Yang penting bahan baik, bumbu pas, dan dibuat dengan hati.</p><b>— Bu Rina, Pemilik</b></div>
+</div></section>
+
+<section id="galeri"><div class="container">
+  <div class="section-head"><div><div class="eyebrow">Lihat menu kami</div><h2 class="section-title">Galeri</h2></div></div>
+  <div class="menu-grid">
+    <div class="card"><div class="card-img">🍛</div></div><div class="card"><div class="card-img">🥩</div></div><div class="card"><div class="card-img">🥗</div></div><div class="card"><div class="card-img">🍳</div></div>
+  </div>
+</div></section>
+
+<section><div class="container"><div class="cta"><div><h2>Mau pesan untuk acara?</h2><p>Kami siap melayani pesanan untuk kantor, arisan, ulang tahun, dan acara keluarga.</p></div><a class="btn btn-orange" href="https://wa.me/6281234567890" target="_blank">💬 Hubungi Kami</a></div></div></section>
+
+<section id="lokasi"><div class="container">
+  <div class="section-head"><div><div class="eyebrow">Datang & pesan</div><h2 class="section-title">Temukan Kami</h2></div></div>
+  <div class="contact-grid" id="kontak">
+    <div class="contact-card"><b>📍 Alamat</b><span>Jl. Pulasaren No. 56C<br>Kota Cirebon, Jawa Barat</span></div>
+    <div class="contact-card"><b>🕐 Jam Buka</b><span>Senin – Minggu<br>06.00 – 16.00 WIB</span></div>
+    <div class="contact-card"><b>📱 WhatsApp</b><span>0812-3456-7890<br>Fast Response</span></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="container footer"><div><b>Warung Nasi Jamblang Bu Rina</b><br><small>Contoh website demo UMKM kuliner.</small></div><small>© 2026 Demo Website UMKM</small></div></footer>
+</body>
+                                                                               </html>
