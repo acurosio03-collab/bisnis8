@@ -3,94 +3,401 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Warung Nasi Jamblang Bu Rina — Demo Website UMKM</title>
-<meta name="description" content="Demo website UMKM kuliner Cirebon.">
+<title>Nasi Jamblang Bu Rina — Sejak 1998, Cirebon</title>
+<meta name="description" content="Nasi Jamblang Bu Rina, kuliner khas Cirebon sejak 1998. Dibungkus daun jati, disajikan dengan lauk pilihan.">
 <style>
-:root{--brown:#6d3212;--orange:#e88a1a;--green:#2f7d32;--cream:#fff9ef;--ink:#2b211b;--muted:#75685f}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff}
-a{text-decoration:none;color:inherit}.container{max-width:1120px;margin:auto;padding:0 22px}
-header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid #eee}
-.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--brown)}.brand span{display:block;font-size:13px;color:var(--orange)}.brand b{font-family:Georgia,serif;font-size:24px}
-nav{display:flex;gap:24px;font-size:14px;font-weight:700}nav a:hover{color:var(--orange)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 19px;border-radius:999px;font-weight:800;border:0;cursor:pointer}.btn-primary{background:var(--green);color:#fff}.btn-orange{background:var(--orange);color:#fff}.btn-outline{border:1px solid #fff;color:#fff;background:transparent}
-.hero{min-height:600px;display:flex;align-items:center;background:linear-gradient(90deg,rgba(35,17,8,.88),rgba(35,17,8,.42)),url('hero-food.png') center/cover no-repeat;color:#fff}
-.hero-content{max-width:610px;padding:90px 0}.badge{display:inline-block;background:#9a4c17;padding:8px 14px;border-radius:999px;font-size:13px;font-weight:800;margin-bottom:16px}.hero h1{font-size:clamp(44px,7vw,76px);line-height:.98;margin:0 0 20px;font-family:Georgia,serif}.hero p{font-size:19px;line-height:1.6;max-width:560px;color:#f5eee8}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-.features{margin-top:-44px;position:relative}.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border-radius:20px;box-shadow:0 12px 35px rgba(0,0,0,.12);padding:24px}.feature{padding:10px 18px;border-right:1px solid #eee}.feature:last-child{border:0}.feature strong{display:block;margin-bottom:5px}.feature small{color:var(--muted);line-height:1.5}
-section{padding:90px 0}.section-head{display:flex;align-items:end;justify-content:space-between;margin-bottom:30px}.eyebrow{color:var(--orange);font-weight:900;font-size:13px;text-transform:uppercase;letter-spacing:1px}.section-title{font-family:Georgia,serif;font-size:40px;margin:7px 0 0}.muted{color:var(--muted);line-height:1.7}
-.menu-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.card{border:1px solid #eee;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 5px 20px rgba(0,0,0,.05)}.card-img{height:190px;background:linear-gradient(135deg,#f0d2a6,#8c4218);display:flex;align-items:center;justify-content:center;color:#fff;font-size:50px}.card-body{padding:18px}.card h3{margin:0 0 7px;font-size:18px}.price{color:var(--green);font-weight:900;font-size:18px;margin-top:12px}
-.about{background:var(--cream)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.story{background:#fff;border-radius:22px;padding:32px;box-shadow:0 10px 30px rgba(0,0,0,.06)}.story h3{font-family:Georgia,serif;font-size:28px}.quote{border-left:4px solid var(--orange);padding-left:18px;font-style:italic;color:#5f5148}
-.cta{background:var(--brown);color:#fff;border-radius:24px;padding:45px;display:flex;justify-content:space-between;align-items:center;gap:30px}.cta h2{font-family:Georgia,serif;font-size:34px;margin:0 0 8px}.cta p{margin:0;color:#eadbd0}
-.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.contact-card{padding:24px;border:1px solid #eee;border-radius:18px}.contact-card b{display:block;margin-bottom:8px}.contact-card span{color:var(--muted);line-height:1.6}
-footer{background:#221812;color:#fff;padding:35px 0}.footer{display:flex;justify-content:space-between;gap:20px}.footer small{color:#c9bcb5}
-@media(max-width:850px){nav{display:none}.feature-grid,.menu-grid{grid-template-columns:repeat(2,1fr)}.feature:nth-child(2){border:0}.about-grid{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}.cta{display:block}.cta .btn{margin-top:20px}.hero{min-height:560px}}
-@media(max-width:520px){.feature-grid,.menu-grid{grid-template-columns:1fr}.feature{border:0;border-bottom:1px solid #eee}.feature:last-child{border:0}.hero h1{font-size:48px}.section-title{font-size:32px}.nav{height:68px}.brand b{font-size:19px}}
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..700&family=Work+Sans:wght@400;500;600;700&display=swap');
+
+:root{
+  --ink:#241C15;
+  --leaf-deep:#28351F;
+  --leaf-mid:#47592F;
+  --leaf-light:#6C8049;
+  --rice:#F6EFDD;
+  --rice-soft:#FBF7EC;
+  --clay:#B3491E;
+  --clay-dark:#8F3A17;
+  --gold:#C0983D;
+  --muted:#7A6E5E;
+  --muted-dark:#CBD1BC;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:'Work Sans',Arial,sans-serif;
+  color:var(--ink);
+  background:var(--rice-soft);
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none;}
+img,svg{display:block;max-width:100%;}
+.container{max-width:1160px;margin:0 auto;padding:0 24px;}
+h1,h2,h3{font-family:'Fraunces',serif;margin:0;font-weight:600;}
+p{margin:0;}
+:focus-visible{outline:2px solid var(--clay);outline-offset:3px;}
+
+/* ---------- hero entrance animation (plays on load, no JS/scroll dependency) ---------- */
+.hero-anim{animation:heroIn .8s cubic-bezier(.2,.7,.2,1) both;}
+@keyframes heroIn{from{opacity:0;transform:translateY(16px);}to{opacity:1;transform:translateY(0);}}
+@media (prefers-reduced-motion:reduce){.hero-anim{animation:none;}}
+
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:40;background:rgba(251,247,236,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(36,28,21,.08);}
+.nav{height:84px;display:flex;align-items:center;justify-content:space-between;gap:20px;}
+.brand{display:flex;align-items:center;gap:11px;}
+.brand .mark{width:38px;height:38px;flex-shrink:0;}
+.brand-text{line-height:1.15;}
+.brand-text .eyebrow-brand{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--clay);font-weight:600;}
+.brand-text b{font-family:'Fraunces',serif;font-size:22px;font-weight:600;}
+nav.links{display:flex;gap:30px;font-size:14.5px;font-weight:500;color:var(--ink);}
+nav.links a{position:relative;padding:6px 0;}
+nav.links a:after{content:'';position:absolute;left:0;bottom:0;width:0;height:1.5px;background:var(--clay);transition:width .25s ease;}
+nav.links a:hover:after{width:100%;}
+.wa-btn{display:inline-flex;align-items:center;gap:9px;background:var(--leaf-deep);color:var(--rice-soft);padding:12px 20px;border-radius:999px;font-weight:600;font-size:14px;border:none;cursor:pointer;transition:background .2s ease, transform .2s ease;}
+.wa-btn:hover{background:var(--clay-dark);transform:translateY(-1px);}
+.wa-btn.outline{background:transparent;border:1.5px solid rgba(251,247,236,.55);color:var(--rice-soft);}
+.wa-btn.outline:hover{background:rgba(251,247,236,.12);}
+
+/* ---------- hero ---------- */
+.hero{background:radial-gradient(120% 140% at 78% 15%, #3A4A28 0%, var(--leaf-deep) 55%, #1E2818 100%);color:var(--rice-soft);position:relative;overflow:hidden;}
+.hero-veins{position:absolute;inset:0;opacity:.15;pointer-events:none;}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:96px 0 70px;position:relative;z-index:2;}
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(192,152,61,.16);border:1px solid rgba(192,152,61,.4);color:var(--gold);padding:7px 15px;border-radius:999px;font-size:12.5px;font-weight:600;letter-spacing:.03em;margin-bottom:22px;}
+.hero h1{font-size:clamp(40px,5.6vw,64px);line-height:1.03;font-weight:600;letter-spacing:-.01em;}
+.hero h1 em{font-style:italic;color:var(--gold);font-weight:500;}
+.hero p.lede{margin-top:22px;font-size:17.5px;line-height:1.65;max-width:460px;color:#E7E4D6;}
+.hero .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px;}
+.btn-clay{background:var(--clay);color:#fff;padding:14px 24px;border-radius:999px;font-weight:600;font-size:15px;display:inline-flex;align-items:center;gap:9px;border:none;cursor:pointer;transition:background .2s ease, transform .2s ease;}
+.btn-clay:hover{background:var(--clay-dark);transform:translateY(-1px);}
+.hero-stats{display:flex;gap:30px;margin-top:46px;padding-top:26px;border-top:1px solid rgba(251,247,236,.16);}
+.hero-stats .stat b{display:block;font-family:'Fraunces',serif;font-size:26px;font-weight:600;color:var(--gold);}
+.hero-stats .stat span{font-size:12.5px;color:#C9C6B6;}
+
+.leaf-illustration{position:relative;width:100%;max-width:430px;justify-self:center;}
+.leaf-illustration svg{width:100%;height:auto;filter:drop-shadow(0 30px 45px rgba(0,0,0,.35));}
+
+/* torn-leaf divider */
+.torn-divider{display:block;width:100%;height:46px;position:relative;margin-top:-1px;}
+
+/* ---------- features strip ---------- */
+.features{padding:56px 0 10px;}
+.feature-row{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:var(--rice);border-radius:20px;overflow:hidden;box-shadow:0 20px 50px -30px rgba(36,28,21,.35);}
+.feature{padding:26px 24px;border-right:1px solid rgba(36,28,21,.08);}
+.feature:last-child{border-right:none;}
+.feature .ico{width:30px;height:30px;color:var(--clay);margin-bottom:12px;}
+.feature strong{display:block;font-family:'Fraunces',serif;font-weight:600;font-size:16.5px;margin-bottom:5px;}
+.feature small{color:var(--muted);font-size:13.5px;line-height:1.5;}
+
+/* ---------- section shared ---------- */
+section{padding:88px 0;}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:38px;}
+.eyebrow{color:var(--clay);font-weight:700;font-size:12.5px;text-transform:uppercase;letter-spacing:.14em;}
+.section-title{font-size:clamp(28px,3.4vw,40px);margin-top:9px;}
+.muted{color:var(--muted);line-height:1.75;font-size:15.5px;}
+.link-more{font-size:14px;font-weight:600;color:var(--clay-dark);white-space:nowrap;}
+.link-more:hover{text-decoration:underline;}
+
+/* ---------- menu ---------- */
+.menu-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;}
+.menu-card{position:relative;background:var(--rice);border-radius:4px 4px 20px 20px;padding-top:0;overflow:visible;transition:transform .3s ease;}
+.menu-card:hover{transform:translateY(-6px);}
+.menu-flap{height:96px;background:linear-gradient(135deg,var(--leaf-mid),var(--leaf-deep));clip-path:polygon(0 0,100% 0,100% 62%,50% 100%,0 62%);display:flex;align-items:center;justify-content:center;}
+.menu-flap svg{width:44px;height:44px;color:var(--rice-soft);opacity:.95;}
+.menu-body{padding:20px 20px 24px;border:1px solid rgba(36,28,21,.08);border-top:none;border-radius:0 0 20px 20px;}
+.menu-body h3{font-size:17.5px;font-weight:600;margin-bottom:6px;}
+.menu-body p{color:var(--muted);font-size:13.5px;line-height:1.55;}
+.menu-price{display:flex;align-items:center;justify-content:space-between;margin-top:16px;padding-top:14px;border-top:1px dashed rgba(36,28,21,.15);}
+.menu-price b{font-family:'Fraunces',serif;color:var(--clay-dark);font-size:17px;}
+.menu-price span{font-size:11.5px;color:var(--muted);letter-spacing:.05em;text-transform:uppercase;}
+
+/* ---------- about ---------- */
+.about{background:var(--leaf-deep);color:var(--rice-soft);position:relative;overflow:hidden;}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;}
+.about .eyebrow{color:var(--gold);}
+.about h2{color:var(--rice-soft);}
+.about .muted{color:#D3D0C1;}
+.about .muted + .muted{margin-top:14px;}
+.story-card{background:var(--rice-soft);color:var(--ink);border-radius:6px 24px 24px 24px;padding:36px;position:relative;box-shadow:0 30px 60px -30px rgba(0,0,0,.5);}
+.story-card:before{content:'"';position:absolute;top:14px;left:24px;font-family:'Fraunces',serif;font-size:64px;color:var(--clay);opacity:.25;line-height:1;}
+.story-card h3{font-size:23px;font-style:italic;font-weight:500;line-height:1.4;position:relative;z-index:1;}
+.story-card .quote{margin-top:14px;color:var(--muted);font-size:14.5px;line-height:1.65;border-left:3px solid var(--clay);padding-left:16px;}
+.story-card .sig{margin-top:18px;font-weight:600;font-size:14px;color:var(--clay-dark);}
+
+/* ---------- moments / gallery ---------- */
+.moments-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;}
+.moment{background:var(--rice);border-radius:18px;padding:28px 22px;text-align:center;}
+.moment .ico{width:38px;height:38px;color:var(--clay);margin:0 auto 14px;}
+.moment b{display:block;font-family:'Fraunces',serif;font-size:15.5px;font-weight:600;margin-bottom:4px;}
+.moment span{font-size:12.5px;color:var(--muted);}
+
+/* ---------- cta ---------- */
+.cta-wrap{padding:0 0 88px;}
+.cta{background:linear-gradient(120deg,var(--clay),var(--clay-dark));color:#fff;border-radius:26px;padding:50px;display:flex;justify-content:space-between;align-items:center;gap:30px;position:relative;overflow:hidden;}
+.cta h2{color:#fff;font-size:clamp(24px,3vw,32px);}
+.cta p{color:#F7DCC9;margin-top:8px;max-width:420px;line-height:1.6;}
+.cta .wa-btn{background:#fff;color:var(--clay-dark);}
+.cta .wa-btn:hover{background:#FCEFE4;}
+
+/* ---------- location ---------- */
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+.contact-card{padding:26px 24px;background:var(--rice);border-radius:18px;}
+.contact-card .ico{width:26px;height:26px;color:var(--clay);margin-bottom:14px;}
+.contact-card b{display:block;font-family:'Fraunces',serif;font-weight:600;margin-bottom:8px;font-size:16px;}
+.contact-card span{color:var(--muted);line-height:1.65;font-size:14px;}
+
+/* ---------- footer ---------- */
+footer{background:var(--ink);color:#D9D4C6;padding:40px 0;}
+.footer{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;}
+.footer .brand-text b{color:#fff;}
+.footer small{color:#8C8575;font-size:12.5px;}
+
+/* ---------- responsive ---------- */
+@media(max-width:900px){
+  nav.links{display:none;}
+  .hero-inner{grid-template-columns:1fr;padding-top:56px;}
+  .leaf-illustration{max-width:300px;order:-1;}
+  .feature-row,.menu-grid,.moments-grid{grid-template-columns:repeat(2,1fr);}
+  .feature{border-right:none;border-bottom:1px solid rgba(36,28,21,.08);}
+  .about-grid{grid-template-columns:1fr;}
+  .contact-grid{grid-template-columns:1fr;}
+  .cta{flex-direction:column;text-align:center;}
+}
+@media(max-width:540px){
+  .feature-row,.menu-grid,.moments-grid{grid-template-columns:1fr;}
+  .nav{height:72px;}
+  .brand-text b{font-size:19px;}
+  .hero-inner{padding:44px 0 50px;}
+  .hero-stats{gap:20px;flex-wrap:wrap;}
+  section{padding:60px 0;}
+}
 </style>
 </head>
 <body>
+
 <header>
   <div class="container nav">
-    <a class="brand" href="#"><span>🍃</span><div><span>Warung Nasi Jamblang</span><b>Bu Rina</b></div></a>
-    <nav>
-      <a href="#menu">Menu</a><a href="#tentang">Tentang Kami</a><a href="#galeri">Galeri</a><a href="#lokasi">Lokasi</a>
+    <a class="brand" href="#">
+      <svg class="mark" viewBox="0 0 40 40" fill="none"><path d="M20 3C11 6 5 14 5 22c0 8 6.7 15 15 15s15-7 15-15C35 14 29 6 20 3Z" fill="#47592F"/><path d="M20 3C11 6 5 14 5 22c0 8 6.7 15 15 15V3Z" fill="#28351F"/><path d="M20 10v24" stroke="#F6EFDD" stroke-width="1.2" opacity=".5"/></svg>
+      <span class="brand-text"><span class="eyebrow-brand">Kuliner Cirebon</span><b>Nasi Jamblang Bu Rina</b></span>
+    </a>
+    <nav class="links">
+      <a href="#menu">Menu</a><a href="#tentang">Tentang</a><a href="#momen">Momen</a><a href="#lokasi">Lokasi</a>
     </nav>
-    <a class="btn btn-primary" href="https://wa.me/6281234567890" target="_blank">💬 Pesan via WhatsApp</a>
+    <a class="wa-btn" href="https://wa.me/6281234567890" target="_blank" rel="noopener">Pesan via WhatsApp</a>
   </div>
 </header>
 
 <main>
+
 <section class="hero">
-  <div class="container hero-content">
-    <span class="badge">Kuliner Khas Cirebon</span>
-    <h1>Nasi Jamblang<br>Bu Rina</h1>
-    <p>Cita rasa khas Cirebon sejak 1998. Bumbu meresap, lauk berlimpah, harga bersahabat.</p>
-    <div class="actions">
-      <a class="btn btn-orange" href="#menu">🍽 Lihat Menu</a>
-      <a class="btn btn-outline" href="https://wa.me/6281234567890" target="_blank">💬 Pesan Sekarang</a>
+  <svg class="hero-veins" viewBox="0 0 1200 700" preserveAspectRatio="none"><path d="M0,60 C300,120 900,20 1200,90" stroke="#F6EFDD" stroke-width="1"/><path d="M0,220 C400,270 800,170 1200,240" stroke="#F6EFDD" stroke-width="1"/><path d="M0,420 C350,380 850,470 1200,410" stroke="#F6EFDD" stroke-width="1"/><path d="M0,600 C300,650 900,560 1200,620" stroke="#F6EFDD" stroke-width="1"/></svg>
+  <div class="container hero-inner">
+    <div class="hero-anim" style="animation-delay:.05s">
+      <span class="badge">✦ Sejak 1998 · Dibungkus Daun Jati</span>
+      <h1>Nasi Jamblang,<br><em>dibuka pelan-pelan.</em></h1>
+      <p class="lede">Bukan nasi bungkus daun pisang biasa — nasi jamblang dibungkus daun jati, tradisi para blandong Cirebon sejak dulu. Bu Rina meneruskannya sejak 1998, satu porsi, satu cerita.</p>
+      <div class="actions">
+        <a class="btn-clay" href="#menu">Lihat Menu Unggulan →</a>
+        <a class="wa-btn outline" href="https://wa.me/6281234567890" target="_blank" rel="noopener">Pesan Sekarang</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>27+</b><span>Tahun Berdiri</span></div>
+        <div class="stat"><b>4</b><span>Menu Andalan</span></div>
+        <div class="stat"><b>06–16</b><span>Buka Setiap Hari</span></div>
+      </div>
+    </div>
+    <div class="leaf-illustration hero-anim" style="animation-delay:.25s">
+      <svg viewBox="0 0 480 480" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <clipPath id="leafClip"><path d="M240,30 C360,55 440,150 440,245 C440,355 355,435 240,455 C125,435 40,355 40,245 C40,150 120,55 240,30 Z"/></clipPath>
+        </defs>
+        <path d="M240,30 C360,55 440,150 440,245 C440,355 355,435 240,455 C125,435 40,355 40,245 C40,150 120,55 240,30 Z" fill="#5C7038"/>
+        <g clip-path="url(#leafClip)" opacity=".55">
+          <ellipse cx="140" cy="140" rx="46" ry="30" fill="#47592F"/>
+          <ellipse cx="330" cy="120" rx="38" ry="26" fill="#3C4C28"/>
+          <ellipse cx="360" cy="300" rx="50" ry="34" fill="#47592F"/>
+          <ellipse cx="120" cy="340" rx="42" ry="28" fill="#3C4C28"/>
+          <ellipse cx="240" cy="60" rx="34" ry="20" fill="#47592F"/>
+        </g>
+        <path d="M240,40 C240,180 240,300 240,448" stroke="#28351F" stroke-width="2" opacity=".35" fill="none"/>
+        <ellipse cx="215" cy="255" rx="118" ry="88" fill="#F6EFDD"/>
+        <ellipse cx="175" cy="225" rx="8" ry="6" fill="#E7DCB8"/>
+        <ellipse cx="245" cy="290" rx="7" ry="5" fill="#E7DCB8"/>
+        <ellipse cx="195" cy="285" rx="6" ry="5" fill="#E7DCB8"/>
+        <path d="M300,180 C325,195 335,215 320,235 C305,250 280,245 270,225 C262,208 278,188 300,180Z" fill="#8F3A17"/>
+        <path d="M310,270 C332,280 338,302 322,316 C305,328 282,320 276,300 C271,285 288,262 310,270Z" fill="#B3491E"/>
+        <circle cx="330" cy="235" r="7" fill="#C0281A"/>
+        <circle cx="345" cy="250" r="5" fill="#C0281A"/>
+        <circle cx="336" cy="264" r="4.5" fill="#C0281A"/>
+        <path d="M120,190 C130,175 148,172 158,185" stroke="#C0983D" stroke-width="4" stroke-linecap="round" fill="none"/>
+        <path d="M115,215 C126,202 144,200 153,214" stroke="#C0983D" stroke-width="4" stroke-linecap="round" fill="none"/>
+      </svg>
+    </div>
+  </div>
+  <svg class="torn-divider" viewBox="0 0 1200 46" preserveAspectRatio="none">
+    <path d="M0,46 L0,18 L40,30 L85,10 L130,26 L175,6 L220,22 L265,4 L310,20 L355,8 L400,24 L445,10 L490,26 L535,6 L580,22 L625,4 L670,20 L715,10 L760,26 L805,8 L850,24 L895,6 L940,22 L985,4 L1030,20 L1075,10 L1120,26 L1160,8 L1200,18 L1200,46 Z" fill="#FBF7EC"/>
+  </svg>
+</section>
+
+<section class="features">
+  <div class="container">
+    <div class="feature-row">
+      <div class="feature">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 14c0-5 3.5-9 8-9s8 4 8 9"/><path d="M4 14h16v2a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2Z"/></svg>
+        <strong>Dibungkus Daun Jati</strong>
+        <small>Bukan daun pisang — aroma dan rasanya khas, sesuai tradisi asli Jamblang.</small>
+      </div>
+      <div class="feature">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v3M5 8l2 2M19 8l-2 2M4 15h16M6 15a6 6 0 0 1 12 0"/></svg>
+        <strong>Dimasak Tiap Pagi</strong>
+        <small>Lauk digoreng dan diracik dari dini hari, disajikan hangat sepanjang hari.</small>
+      </div>
+      <div class="feature">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21c-4-3-8-6.5-8-11a5 5 0 0 1 8-4 5 5 0 0 1 8 4c0 4.5-4 8-8 11Z"/></svg>
+        <strong>Resep Turun-Temurun</strong>
+        <small>Diteruskan dari generasi sebelumnya, rasanya dijaga tetap sama sejak 1998.</small>
+      </div>
+      <div class="feature">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 13l2-6h10l2 6M3 13v5h14v-5M3 13h14M7 21v-3M15 21v-3"/><circle cx="7" cy="18" r="1"/><circle cx="15" cy="18" r="1"/></svg>
+        <strong>Siap Antar Cirebon</strong>
+        <small>Layanan antar untuk area kota, cocok untuk acara kantor dan keluarga.</small>
+      </div>
     </div>
   </div>
 </section>
 
-<div class="container features"><div class="feature-grid">
-  <div class="feature"><strong>🌿 Masakan Fresh</strong><small>Dimasak setiap hari dari bahan pilihan.</small></div>
-  <div class="feature"><strong>🍲 Rasa Otentik</strong><small>Resep turun-temurun khas Cirebon.</small></div>
-  <div class="feature"><strong>🏷 Harga Terjangkau</strong><small>Porsi banyak, harga bersahabat.</small></div>
-  <div class="feature"><strong>🛵 Siap Antar</strong><small>Melayani pesanan antar wilayah Cirebon.</small></div>
-</div></div>
-
-<section id="menu"><div class="container">
-  <div class="section-head"><div><div class="eyebrow">Favorit pelanggan</div><h2 class="section-title">Menu Unggulan</h2></div><a href="#kontak" class="btn btn-orange">Pesan Sekarang</a></div>
-  <div class="menu-grid">
-    <article class="card"><div class="card-img">🍚</div><div class="card-body"><h3>Nasi Jamblang Komplit</h3><p class="muted">Nasi + pilihan lauk khas Jamblang.</p><div class="price">Rp18.000</div></div></article>
-    <article class="card"><div class="card-img">🥘</div><div class="card-body"><h3>Empal Gentong</h3><p class="muted">Empal daging sapi kuah rempah khas Cirebon.</p><div class="price">Rp20.000</div></div></article>
-    <article class="card"><div class="card-img">🥚</div><div class="card-body"><h3>Telur Balado</h3><p class="muted">Telur rebus dengan bumbu balado pedas manis.</p><div class="price">Rp6.000</div></div></article>
-    <article class="card"><div class="card-img">🌶️</div><div class="card-body"><h3>Perkedel Kentang</h3><p class="muted">Perkedel kentang spesial buatan sendiri.</p><div class="price">Rp4.000</div></div></article>
+<section id="menu">
+  <div class="container">
+    <div class="section-head">
+      <div><div class="eyebrow">Favorit pelanggan</div><h2 class="section-title">Menu Unggulan</h2></div>
+      <a href="https://wa.me/6281234567890" target="_blank" rel="noopener" class="link-more">Pesan semua via WhatsApp →</a>
+    </div>
+    <div class="menu-grid">
+      <article class="menu-card">
+        <div class="menu-flap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="15" rx="8" ry="4"/><path d="M4 15V9a8 3 0 0 1 16 0v6"/></svg></div>
+        <div class="menu-body">
+          <h3>Nasi Jamblang Komplit</h3>
+          <p>Nasi hangat dibungkus daun jati dengan pilihan lauk khas Jamblang.</p>
+          <div class="menu-price"><b>Rp18.000</b><span>Best Seller</span></div>
+        </div>
+      </article>
+      <article class="menu-card">
+        <div class="menu-flap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 11a7 7 0 0 1 14 0v2a7 7 0 0 1-14 0v-2Z"/><path d="M9 5c0-1 .5-2 1-2M14 5c0-1 .5-2 1-2"/></svg></div>
+        <div class="menu-body">
+          <h3>Empal Gentong</h3>
+          <p>Empal daging sapi kuah rempah, dimasak lama dalam gentong tanah liat.</p>
+          <div class="menu-price"><b>Rp20.000</b><span>Kuah Rempah</span></div>
+        </div>
+      </article>
+      <article class="menu-card">
+        <div class="menu-flap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><ellipse cx="12" cy="13" rx="6" ry="8"/><circle cx="10" cy="12" r="1" fill="currentColor" stroke="none"/><circle cx="14" cy="15" r="1" fill="currentColor" stroke="none"/></svg></div>
+        <div class="menu-body">
+          <h3>Telur Balado</h3>
+          <p>Telur rebus berbalut sambal balado pedas manis, favorit pelengkap nasi.</p>
+          <div class="menu-price"><b>Rp6.000</b><span>Pedas Manis</span></div>
+        </div>
+      </article>
+      <article class="menu-card">
+        <div class="menu-flap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="7"/><path d="M8 12h8M8 9h5M8 15h5"/></svg></div>
+        <div class="menu-body">
+          <h3>Perkedel Kentang</h3>
+          <p>Perkedel kentang buatan sendiri, digoreng renyah di luar lembut di dalam.</p>
+          <div class="menu-price"><b>Rp4.000</b><span>Buatan Sendiri</span></div>
+        </div>
+      </article>
+    </div>
   </div>
-</div></section>
+</section>
 
-<section class="about" id="tentang"><div class="container about-grid">
-  <div><div class="eyebrow">Cerita di balik rasa</div><h2 class="section-title">Dari dapur kecil,<br>jadi favorit keluarga.</h2><p class="muted">Warung Nasi Jamblang Bu Rina berdiri sejak 1998. Berawal dari usaha kecil di depan rumah, kini menjadi salah satu pilihan kuliner untuk warga dan wisatawan yang ingin menikmati cita rasa khas Cirebon.</p><p class="muted">Kami berkomitmen menyajikan makanan dengan rasa terbaik dan pelayanan yang ramah.</p></div>
-  <div class="story"><h3>“Masakan rumahan, rasa yang bikin pulang lagi.”</h3><p class="quote">Kami percaya makanan enak tidak harus mahal. Yang penting bahan baik, bumbu pas, dan dibuat dengan hati.</p><b>— Bu Rina, Pemilik</b></div>
-</div></section>
-
-<section id="galeri"><div class="container">
-  <div class="section-head"><div><div class="eyebrow">Lihat menu kami</div><h2 class="section-title">Galeri</h2></div></div>
-  <div class="menu-grid">
-    <div class="card"><div class="card-img">🍛</div></div><div class="card"><div class="card-img">🥩</div></div><div class="card"><div class="card-img">🥗</div></div><div class="card"><div class="card-img">🍳</div></div>
+<section class="about" id="tentang">
+  <div class="container about-grid">
+    <div>
+      <div class="eyebrow">Cerita di balik rasa</div>
+      <h2 class="section-title">Dari depan rumah,<br>jadi langganan Cirebon.</h2>
+      <p class="muted">Warung Nasi Jamblang Bu Rina berdiri sejak 1998, berawal dari lapak kecil di depan rumah. Kini jadi salah satu tujuan warga dan wisatawan yang ingin mencicipi nasi jamblang asli — dibungkus daun jati, bukan daun pisang seperti nasi bungkus pada umumnya.</p>
+      <p class="muted">Setiap lauk digoreng dan diracik dari dini hari, dengan resep yang dijaga tetap sama dari generasi ke generasi.</p>
+    </div>
+    <div class="story-card">
+      <h3>Masakan rumahan, rasa yang bikin pulang lagi.</h3>
+      <p class="quote">Kami percaya makanan enak tidak harus mahal. Yang penting bahan baik, bumbu pas, dan dibuat dengan hati — sama seperti dulu waktu pertama kali buka lapak di depan rumah.</p>
+      <div class="sig">— Bu Rina, Pemilik</div>
+    </div>
   </div>
-</div></section>
+</section>
 
-<section><div class="container"><div class="cta"><div><h2>Mau pesan untuk acara?</h2><p>Kami siap melayani pesanan untuk kantor, arisan, ulang tahun, dan acara keluarga.</p></div><a class="btn btn-orange" href="https://wa.me/6281234567890" target="_blank">💬 Hubungi Kami</a></div></div></section>
-
-<section id="lokasi"><div class="container">
-  <div class="section-head"><div><div class="eyebrow">Datang & pesan</div><h2 class="section-title">Temukan Kami</h2></div></div>
-  <div class="contact-grid" id="kontak">
-    <div class="contact-card"><b>📍 Alamat</b><span>Jl. Pulasaren No. 56C<br>Kota Cirebon, Jawa Barat</span></div>
-    <div class="contact-card"><b>🕐 Jam Buka</b><span>Senin – Minggu<br>06.00 – 16.00 WIB</span></div>
-    <div class="contact-card"><b>📱 WhatsApp</b><span>0812-3456-7890<br>Fast Response</span></div>
+<section id="momen">
+  <div class="container">
+    <div class="section-head">
+      <div><div class="eyebrow">Sekilas suasana</div><h2 class="section-title">Momen di Warung</h2></div>
+    </div>
+    <div class="moments-grid">
+      <div class="moment">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 14c0-5 3.5-9 8-9s8 4 8 9"/><path d="M4 14h16v2a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2Z"/></svg>
+        <b>Bungkus Daun Jati</b><span>Dilipat langsung tiap pesanan masuk</span>
+      </div>
+      <div class="moment">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3v6a6 6 0 0 0 12 0V3M9 21h6M12 15v6"/></svg>
+        <b>Lauk Digoreng Segar</b><span>Selalu fresh dari wajan tiap pagi</span>
+      </div>
+      <div class="moment">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg>
+        <b>Buka dari Subuh</b><span>Siap disantap sejak pagi hari</span>
+      </div>
+      <div class="moment">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 3a4 4 0 0 1 0 8M17 3a4 4 0 0 0 0 8M7 21c0-4 2-7 5-7s5 3 5 7"/><circle cx="12" cy="9" r="4"/></svg>
+        <b>Ramah Rombongan</b><span>Meja lega untuk keluarga & kolega</span>
+      </div>
+    </div>
   </div>
-</div></section>
+</section>
+
+<div class="cta-wrap">
+  <div class="container">
+    <div class="cta">
+      <div>
+        <h2>Mau pesan untuk acara?</h2>
+        <p>Kami siap melayani pesanan dalam jumlah banyak — kantor, arisan, hajatan, hingga ulang tahun keluarga.</p>
+      </div>
+      <a class="wa-btn" href="https://wa.me/6281234567890" target="_blank" rel="noopener">Hubungi Kami →</a>
+    </div>
+  </div>
+</div>
+
+<section id="lokasi" style="padding-top:0;">
+  <div class="container">
+    <div class="section-head">
+      <div><div class="eyebrow">Datang & pesan</div><h2 class="section-title">Temukan Kami</h2></div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg>
+        <b>Alamat</b>
+        <span>Jl. Pulasaren No. 56C<br>Kota Cirebon, Jawa Barat</span>
+      </div>
+      <div class="contact-card">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+        <b>Jam Buka</b>
+        <span>Senin – Minggu<br>06.00 – 16.00 WIB</span>
+      </div>
+      <div class="contact-card">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h16v13H7l-3 3V4Z"/></svg>
+        <b>WhatsApp</b>
+        <span>0812-3456-7890<br>Fast response</span>
+      </div>
+    </div>
+  </div>
+</section>
+
 </main>
 
-<footer><div class="container footer"><div><b>Warung Nasi Jamblang Bu Rina</b><br><small>Contoh website demo UMKM kuliner.</small></div><small>© 2026 Demo Website UMKM</small></div></footer>
+<footer>
+  <div class="container footer">
+    <span class="brand-text"><b style="font-family:'Fraunces',serif;font-size:18px;">Nasi Jamblang Bu Rina</b><br><small>Kuliner khas Cirebon, sejak 1998.</small></span>
+    <small>© 2026 Nasi Jamblang Bu Rina. Dibuat dengan daun jati & sedikit kode.</small>
+  </div>
+</footer>
+
+
 </body>
-                                                                               </html>
+</html>
